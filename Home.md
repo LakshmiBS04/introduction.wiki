@@ -1,4 +1,5 @@
-# INTRODUCTION
+# INTREDUCING
+## TEAM B1
 |slno|name|hobbies|photos|
 |----|----|-------|------|
 |1|Lakshmi.B.S|painting|<img src="https://user-images.githubusercontent.com/105427735/168063690-7bf01e94-7db9-4456-8ba2-9ebae96c7ac5.png" width="150" height="200">|
