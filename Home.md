@@ -1,4 +1,4 @@
-# INTREDUCING
+# INTRODUCING
 ## TEAM B1
 |slno|name|hobbies|photos|
 |----|----|-------|------|
